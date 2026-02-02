@@ -241,4 +241,296 @@
     animation: floatUp 1.5s ease-out forwards;
   }
   
+  @keyframes fade-in {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
   
+  @keyframes gradient-shift {
+    0%, 100% {
+      background-position: 0% 50%;
+    }
+    50% {
+      background-position: 100% 50%;
+    }
+  }
+  
+  .animate-fade-in {
+    animation: fade-in 0.8s ease-out;
+  }
+  
+  .animate-gradient-shift {
+    animation: gradient-shift 3s ease infinite;
+  }
+/* Blood drip effect */
+@keyframes blood-drip {
+  0%, 100% {
+    transform: translateY(0);
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(10px);
+    opacity: 0.3;
+  }
+}
+
+@keyframes drip {
+  0% {
+    height: 0;
+    opacity: 0;
+  }
+  50% {
+    height: 48px;
+    opacity: 0.7;
+  }
+  100% {
+    height: 48px;
+    opacity: 0;
+  }
+}
+
+/* Bat flight patterns - MORE VARIATIONS */
+@keyframes float-bat-1 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate(30px, -20px) rotate(5deg);
+  }
+  50% {
+    transform: translate(60px, 10px) rotate(-5deg);
+  }
+  75% {
+    transform: translate(30px, 30px) rotate(3deg);
+  }
+}
+
+@keyframes float-bat-2 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate(-40px, 25px) rotate(-8deg);
+  }
+  66% {
+    transform: translate(-80px, -15px) rotate(8deg);
+  }
+}
+
+@keyframes float-bat-3 {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+  }
+  50% {
+    transform: translate(50px, -40px) scale(1.2);
+  }
+}
+
+@keyframes float-bat-4 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate(-35px, 40px) rotate(-10deg);
+  }
+  50% {
+    transform: translate(-70px, -20px) rotate(5deg);
+  }
+  75% {
+    transform: translate(-35px, 15px) rotate(-5deg);
+  }
+}
+
+@keyframes float-bat-5 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translate(45px, 35px) rotate(12deg) scale(1.15);
+  }
+}
+
+@keyframes float-bat-6 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  33% {
+    transform: translate(55px, -30px) rotate(8deg);
+  }
+  66% {
+    transform: translate(110px, 20px) rotate(-8deg);
+  }
+}
+
+@keyframes float-bat-7 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg);
+  }
+  25% {
+    transform: translate(-50px, -35px) rotate(-12deg);
+  }
+  50% {
+    transform: translate(-100px, 10px) rotate(6deg);
+  }
+  75% {
+    transform: translate(-50px, 40px) rotate(-6deg);
+  }
+}
+
+@keyframes float-bat-8 {
+  0%, 100% {
+    transform: translate(0, 0) rotate(0deg) scale(1);
+  }
+  50% {
+    transform: translate(-60px, -50px) rotate(-15deg) scale(1.25);
+  }
+}
+
+/* CONTINUOUS BLINK effect (replaces flicker-in) */
+@keyframes blink-continuous {
+  0%, 40%, 42%, 45%, 100% {
+    opacity: 1;
+  }
+  41%, 43% {
+    opacity: 0.2;
+  }
+}
+
+/* Slow pulse for blood glow */
+@keyframes pulse-slow {
+  0%, 100% {
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.25;
+  }
+}
+
+/* Slow bounce for skull */
+@keyframes bounce-slow {
+  0%, 100% {
+    transform: translateY(0) translateX(-50%);
+  }
+  50% {
+    transform: translateY(-15px) translateX(-50%);
+  }
+}
+
+.animate-blood-drip {
+  animation: blood-drip 8s ease-in-out infinite;
+}
+
+.animate-drip {
+  animation: drip 2.5s ease-in infinite;
+}
+
+.animate-float-bat-1 {
+  animation: float-bat-1 15s ease-in-out infinite;
+}
+
+.animate-float-bat-2 {
+  animation: float-bat-2 18s ease-in-out infinite;
+}
+
+.animate-float-bat-3 {
+  animation: float-bat-3 20s ease-in-out infinite;
+}
+
+.animate-float-bat-4 {
+  animation: float-bat-4 17s ease-in-out infinite;
+}
+
+.animate-float-bat-5 {
+  animation: float-bat-5 22s ease-in-out infinite;
+}
+
+.animate-float-bat-6 {
+  animation: float-bat-6 19s ease-in-out infinite;
+}
+
+.animate-float-bat-7 {
+  animation: float-bat-7 21s ease-in-out infinite;
+}
+
+.animate-float-bat-8 {
+  animation: float-bat-8 16s ease-in-out infinite;
+}
+
+.animate-blink-continuous {
+  animation: blink-continuous 4s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse-slow 4s ease-in-out infinite;
+}
+
+.animate-bounce-slow {
+  animation: bounce-slow 3s ease-in-out infinite;
+}
+
+/* Enhanced drip animation with delayed entrance */
+@keyframes drip {
+  0% {
+    height: 0;
+    opacity: 0;
+  }
+  30% {
+    height: 80px;
+    opacity: 0.9;
+  }
+  60% {
+    height: 80px;
+    opacity: 0.8;
+  }
+  100% {
+    height: 80px;
+    opacity: 0.7;
+  }
+}
+
+/* Blood pool expansion */
+@keyframes expand-pool {
+  0% {
+    width: 0;
+    opacity: 0;
+  }
+  50% {
+    width: 120px;
+    opacity: 0.8;
+  }
+  100% {
+    width: 100px;
+    opacity: 0.6;
+  }
+}
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 8s linear infinite;
+}
+
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.rotate-y-2 {
+  transform: rotateY(2deg);
+}
+
+.rotate-y-12 {
+  transform: rotateY(12deg);
+}
